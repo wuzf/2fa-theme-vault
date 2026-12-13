@@ -1,5 +1,7 @@
 # Cobalt Desk（钴蓝工作台）
 
+**[在线体验此主题](https://2fa-themes.pages.dev/#vault-for-2fa)**
+
 电脑三栏管理账号，平板并排查看清单和详情，手机点账号查看详情或点验证码直接复制。
 
 ![浅色桌面预览](preview.webp)
